@@ -1,0 +1,1 @@
+- Semantically incorrect command (e.g. \backslash instead of \setminus or \wedge instead of \land of \Leftrightarrow instead of \iff)
