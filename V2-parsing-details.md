@@ -1,1 +1,1 @@
-Implement the parsing using [PEG.js](https://pegjs.org/)
+Implement the parsing using [PEG.js](https://pegjs.org/) as in [LaTeX.js](https://github.com/michael-brade/LaTeX.js).
